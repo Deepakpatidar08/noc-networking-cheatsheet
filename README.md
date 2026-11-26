@@ -1,10 +1,9 @@
 🌐 NOC Engineer Networking Cheat Sheet
 
 <p align="center">
-<img src="https://img.shields.io/badge/Networking-Professional-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/NOC-Operations-green?style=for-the-badge" />
-<img src="https://img.shields.io/badge/VoIP-SIP-orange?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Documentation-Learning-purple?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NETWORKING-PROFESSIONAL-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NOC-OPERATIONS-green?style=for-the-badge" />
+<img src="https://img.shields.io/badge/VOIP-SIP-orange?style=for-the-badge" />
 </p>
 
 A practical networking command reference for NOC Engineers, Network Engineers, and IT Support professionals.
@@ -18,7 +17,7 @@ ipconfig /release	Release DHCP IP
 ipconfig /renew	Renew DHCP IP
 ping 8.8.8.8	Test connectivity
 tracert google.com	Trace network route
-nslookup google.com	Check DNS resolution
+nslookup google.com	Check DNS
 netstat -ano	View network connections
 arp -a	View ARP table
 hostname	Display computer name
@@ -39,13 +38,13 @@ DNS converts domain names into IP addresses.
 
 Useful commands:
 
-bash
+cmd
 nslookup google.com
 
-bash
+cmd
 ipconfig /flushdns
 
-bash
+cmd
 nslookup google.com 8.8.8.8
 
 
@@ -90,7 +89,7 @@ Test external IP connectivity.
 Verify DNS resolution.
 Check network route.
 Check packet loss and latency.
-Review relevant device or service logs.
+Review relevant device logs.
 Document the incident and resolution.
 🛠️ 7. Common Network Issues
 Issue	Initial Troubleshooting
